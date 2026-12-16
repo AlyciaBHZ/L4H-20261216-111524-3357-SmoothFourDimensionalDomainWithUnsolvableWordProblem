@@ -1,0 +1,100 @@
+{
+  "clauses": [
+    {
+      "excerpt": "smooth",
+      "id": "smooth",
+      "lean_fragment": "ContDiff ℝ ∞ F",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ S^4 $",
+      "id": "ambient",
+      "lean_fragment": "EuclideanSpace ℝ (Fin 4)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "submanifolds",
+      "id": "regular",
+      "lean_fragment": "F x = 0 → fderiv ℝ F x ≠ 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "fundamental groups",
+      "id": "group",
+      "lean_fragment": "FundamentalGroup {x // F x ≤ 0} x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "unsolvable word problems",
+      "id": "word",
+      "lean_fragment": "¬ ComputablePred (fun w => eval37237 s w = 1)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-dc3f73faefaedc944bb99fbd97be517af54baef1",
+  "reading": {
+    "en": {
+      "contribution": "An unsolvable word problem occurs in a compact smooth domain.",
+      "credit": "The Garden asserts existence. Gordon’s Theorem 1.3 supplies a surface whose compact exterior gives a witness.",
+      "motivation": "The difficulty in the main question is to realize such a group using a sphere.",
+      "statement": "There exists a compact connected smooth four-dimensional submanifold with boundary in $S^4$ whose fundamental group has unsolvable word problem.",
+      "title": "A smooth domain in four-space with unsolvable word problem"
+    },
+    "zh": {
+      "contribution": "紧致光滑区域中可以出现不可解的字问题。",
+      "credit": "题库给出存在性断言。取 Gordon 定理 1.3 中曲面的紧外部就得到所需例子。",
+      "motivation": "主问还需用球面来实现这样的群。",
+      "statement": "存在四维球面 $S^4$ 中的紧致连通光滑四维带边子流形，其基本群具有不可解的字问题。",
+      "title": "基本群字问题不可解的光滑四维区域"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-111524-3357-SmoothFourDimensionalDomainWithUnsolvableWordProblem",
+  "review_scope": {
+    "boundary_cases": "A regular boundary is allowed. The basepoint ensures nonemptiness. A compact full-dimensional submanifold of the connected sphere without boundary would have to be the sphere itself.",
+    "correspondence": {
+      "conclusion": "The complement or domain has a basepoint whose group admits a finite generating tuple with a noncomputable identity test.",
+      "correspondence": "Use a smooth collar of the boundary with signed normal coordinate negative inside. Smoothly saturate that coordinate to strictly negative and strictly positive constants at the two ends, then extend by the constants. The resulting smooth defining function has nonzero differential at every zero.",
+      "definitions": "The signed letters refer to a finite tuple of group elements. List product evaluates a word, with the empty word evaluating to one. Surjectivity of word evaluation ensures generation. A total decision procedure must recognize exactly the words evaluating to one.",
+      "hypotheses": "Represent the domain in a stereographic chart as a closed sublevel set of a smooth function with zero a regular value. Use a finite generating tuple for the fundamental group.",
+      "reviewer": "site-review-IvKzfTaJyxHqJQrVWxXCJcNxpcJtj1LEWgufmENz-4k",
+      "scope": "The source does not require compactness explicitly. The stated compact connected witness suffices. The complement of the surface retracts onto its exterior by pushing out along the punctured normal disks. The exterior is connected by general position. Place the stereographic pole inside the removed tubular neighbourhood.",
+      "source_statement": "There exists a compact connected smooth four-dimensional submanifold with boundary in $S^4$ whose fundamental group has unsolvable word problem."
+    },
+    "dependencies": "Mathlib fundamental groups and computable predicates on lists of finite indices with signs. Use real Euclidean spaces and Fréchet derivatives.",
+    "domains": "Represent the domain in a stereographic chart as a closed sublevel set of a smooth function with zero a regular value. Use a finite generating tuple for the fundamental group.",
+    "nonvacuity": "The standard closed unit ball is a compact regular sublevel set. Gordon's surface exterior supplies the required group.",
+    "preparer": "site-publication-dc3f73faefaedc944bb99fbd97be517af54baef1",
+    "reviewer": "site-review-IvKzfTaJyxHqJQrVWxXCJcNxpcJtj1LEWgufmENz-4k",
+    "source_sha256": "dcc83f1de4152ad0c66e5e20c12704e262424e1a9a7822f49a9e7129d2178ced",
+    "target_digest": "8cb45166445e259bad6b0e1afcce446493aac3f0be90751d96804ebea07b8553"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Open Problem Garden (rybu)",
+      "Cameron McA. Gordon"
+    ],
+    "locator": "Open Problem Garden, node 37237, Discussion, four-dimensional submanifolds",
+    "path": "README.md",
+    "prior_credit": "The Garden records the existence result and cites Dranišnikov and Repovš on polyhedral realizations of finitely presented groups in four-space. Gordon later constructed a ribbon surface whose compact exterior supplies a smooth witness to this result.",
+    "revision": "dc3f73faefaedc944bb99fbd97be517af54baef1",
+    "sha256": "dcc83f1de4152ad0c66e5e20c12704e262424e1a9a7822f49a9e7129d2178ced"
+  },
+  "source_digest": "dcc83f1de4152ad0c66e5e20c12704e262424e1a9a7822f49a9e7129d2178ced",
+  "sources": {
+    "README.md": {
+      "sha256": "dcc83f1de4152ad0c66e5e20c12704e262424e1a9a7822f49a9e7129d2178ced"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.InnerProductSpace.PiL2\nimport Mathlib.Analysis.Calculus.ContDiff.Defs\nimport Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup\nimport Mathlib.Computability.RE\n\ndef eval37237 {G : Type} [Group G] {k : ℕ} (s : Fin k → G)\n    (w : List (Fin k × Bool)) : G :=\n  (w.map fun i => if i.2 then s i.1 else (s i.1)⁻¹).prod\n\ndef bad37237 (G : Type) [Group G] : Prop :=\n  ∃ (k : ℕ) (s : Fin k → G),\n    (∀ g : G, ∃ w, eval37237 s w = g) ∧\n    ¬ ComputablePred (fun w => eval37237 s w = 1)\n\nopen scoped ContDiff\n\nabbrev E437237 := EuclideanSpace ℝ (Fin 4)\n\ndef wishpool_target_prop : Prop :=\n  ∃ F : E437237 → ℝ, ContDiff ℝ ∞ F ∧\n    (∀ x, F x = 0 → fderiv ℝ F x ≠ 0) ∧\n    IsCompact {x | F x ≤ 0} ∧ IsConnected {x | F x ≤ 0} ∧\n    ∃ x : {x // F x ≤ 0}, bad37237 (FundamentalGroup {x // F x ≤ 0} x)",
+    "state": "preparing",
+    "target_digest": "8cb45166445e259bad6b0e1afcce446493aac3f0be90751d96804ebea07b8553"
+  },
+  "target_id": "proposition"
+}

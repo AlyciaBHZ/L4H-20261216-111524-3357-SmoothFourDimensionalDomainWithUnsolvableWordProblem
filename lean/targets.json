@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "8cb45166445e259bad6b0e1afcce446493aac3f0be90751d96804ebea07b8553",
-      "source": {
-        "revision": "dc3f73faefaedc944bb99fbd97be517af54baef1",
-        "path": "README.md",
-        "sha256": "dcc83f1de4152ad0c66e5e20c12704e262424e1a9a7822f49a9e7129d2178ced",
-        "authors": [
-          "Open Problem Garden (rybu)",
-          "Cameron McA. Gordon"
-        ],
-        "locator": "Open Problem Garden, node 37237, Discussion, four-dimensional submanifolds",
-        "prior_credit": "The Garden records the existence result and cites Dranišnikov and Repovš on polyhedral realizations of finitely presented groups in four-space. Gordon later constructed a ribbon surface whose compact exterior supplies a smooth witness to this result."
-      },
       "reading": {
         "en": {
           "statement": "There exists a compact connected smooth four-dimensional submanifold with boundary in $S^4$ whose fundamental group has unsolvable word problem.",
@@ -36,7 +23,44 @@
           "title": "基本群字问题不可解的光滑四维区域",
           "value": "紧致光滑区域中可以出现不可解的字问题。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A regular boundary is allowed. The basepoint ensures nonemptiness. A compact full-dimensional submanifold of the connected sphere without boundary would have to be the sphere itself.",
+        "correspondence": {
+          "conclusion": "The complement or domain has a basepoint whose group admits a finite generating tuple with a noncomputable identity test.",
+          "correspondence": "Use a smooth collar of the boundary with signed normal coordinate negative inside. Smoothly saturate that coordinate to strictly negative and strictly positive constants at the two ends, then extend by the constants. The resulting smooth defining function has nonzero differential at every zero.",
+          "definitions": "The signed letters refer to a finite tuple of group elements. List product evaluates a word, with the empty word evaluating to one. Surjectivity of word evaluation ensures generation. A total decision procedure must recognize exactly the words evaluating to one.",
+          "hypotheses": "Represent the domain in a stereographic chart as a closed sublevel set of a smooth function with zero a regular value. Use a finite generating tuple for the fundamental group.",
+          "reviewer": "site-review-IvKzfTaJyxHqJQrVWxXCJcNxpcJtj1LEWgufmENz-4k",
+          "scope": "The source does not require compactness explicitly. The stated compact connected witness suffices. The complement of the surface retracts onto its exterior by pushing out along the punctured normal disks. The exterior is connected by general position. Place the stereographic pole inside the removed tubular neighbourhood.",
+          "source_statement": "There exists a compact connected smooth four-dimensional submanifold with boundary in $S^4$ whose fundamental group has unsolvable word problem."
+        },
+        "dependencies": "Mathlib fundamental groups and computable predicates on lists of finite indices with signs. Use real Euclidean spaces and Fréchet derivatives.",
+        "domains": "Represent the domain in a stereographic chart as a closed sublevel set of a smooth function with zero a regular value. Use a finite generating tuple for the fundamental group.",
+        "evidence": {
+          "audit_sha256": "3cfb29d0d9f1669043f7725d8d5f4f4132b5c4b9be51d32ab5656b120180d2d7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c5e83dbdefdb9a0c77cb82e7b228a8738a58673556f7eff2bf694cedf537376c"
+        },
+        "nonvacuity": "The standard closed unit ball is a compact regular sublevel set. Gordon's surface exterior supplies the required group.",
+        "preparer": "site-publication-dc3f73faefaedc944bb99fbd97be517af54baef1",
+        "reviewer": "site-review-IvKzfTaJyxHqJQrVWxXCJcNxpcJtj1LEWgufmENz-4k",
+        "source_sha256": "dcc83f1de4152ad0c66e5e20c12704e262424e1a9a7822f49a9e7129d2178ced",
+        "target_digest": "8cb45166445e259bad6b0e1afcce446493aac3f0be90751d96804ebea07b8553"
+      },
+      "source": {
+        "authors": [
+          "Open Problem Garden (rybu)",
+          "Cameron McA. Gordon"
+        ],
+        "locator": "Open Problem Garden, node 37237, Discussion, four-dimensional submanifolds",
+        "path": "README.md",
+        "prior_credit": "The Garden records the existence result and cites Dranišnikov and Repovš on polyhedral realizations of finitely presented groups in four-space. Gordon later constructed a ribbon surface whose compact exterior supplies a smooth witness to this result.",
+        "revision": "dc3f73faefaedc944bb99fbd97be517af54baef1",
+        "sha256": "dcc83f1de4152ad0c66e5e20c12704e262424e1a9a7822f49a9e7129d2178ced"
+      },
+      "state": "ready",
+      "target_digest": "8cb45166445e259bad6b0e1afcce446493aac3f0be90751d96804ebea07b8553"
     }
   }
 }
