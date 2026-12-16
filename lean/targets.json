@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-111524-3357-SmoothFourDimensionalDomainWithUnsolvableWordProblem",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "8cb45166445e259bad6b0e1afcce446493aac3f0be90751d96804ebea07b8553",
+      "source": {
+        "revision": "dc3f73faefaedc944bb99fbd97be517af54baef1",
+        "path": "README.md",
+        "sha256": "dcc83f1de4152ad0c66e5e20c12704e262424e1a9a7822f49a9e7129d2178ced",
+        "authors": [
+          "Open Problem Garden (rybu)",
+          "Cameron McA. Gordon"
+        ],
+        "locator": "Open Problem Garden, node 37237, Discussion, four-dimensional submanifolds",
+        "prior_credit": "The Garden records the existence result and cites Dranišnikov and Repovš on polyhedral realizations of finitely presented groups in four-space. Gordon later constructed a ribbon surface whose compact exterior supplies a smooth witness to this result."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exists a compact connected smooth four-dimensional submanifold with boundary in $S^4$ whose fundamental group has unsolvable word problem.",
+          "title": "A smooth domain in four-space with unsolvable word problem",
+          "value": "An unsolvable word problem occurs in a compact smooth domain."
+        },
+        "zh": {
+          "statement": "存在四维球面 $S^4$ 中的紧致连通光滑四维带边子流形，其基本群具有不可解的字问题。",
+          "title": "基本群字问题不可解的光滑四维区域",
+          "value": "紧致光滑区域中可以出现不可解的字问题。"
+        }
+      }
+    }
+  }
 }
