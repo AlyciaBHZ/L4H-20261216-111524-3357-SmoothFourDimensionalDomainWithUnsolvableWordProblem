@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A nonempty compact sublevel cannot be all of Euclidean four space. A regular boundary therefore occurs.",
+      "clause": "smooth",
+      "conclusion": "A globally smooth real function determines the domain by its nonpositive values. A single regular domain, basepoint and generating tuple witness the existence claim.",
+      "definitions": "A globally smooth real function determines the domain by its nonpositive values.",
+      "dependencies": "Choose the chart pole inside the removed tube. A signed collar coordinate can be extended by constants on either side to give a global regular defining function. Radial retraction preserves the complement group.",
+      "hypotheses": "The zero level must be regular and the closed sublevel compact and connected. The basepoint excludes the empty set.",
+      "nonvacuity": "The exterior of the genus eighteen surface has compact connected complement outside an open tubular neighborhood.",
+      "quantifiers": "A single regular domain, basepoint and generating tuple witness the existence claim.",
+      "scope_and_credit": "Gordon Theorem 1.3 gives the needed group in a later construction. The polyhedral realization cited by the Garden is distinct from the explicit smooth exterior.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A nonempty compact sublevel cannot be all of Euclidean four space. A regular boundary therefore occurs.",
+      "clause": "ambient",
+      "conclusion": "A point in the omitted tube can be projected away without changing the compact domain. A single regular domain, basepoint and generating tuple witness the existence claim.",
+      "definitions": "A point in the omitted tube can be projected away without changing the compact domain.",
+      "dependencies": "Choose the chart pole inside the removed tube. A signed collar coordinate can be extended by constants on either side to give a global regular defining function. Radial retraction preserves the complement group.",
+      "hypotheses": "The zero level must be regular and the closed sublevel compact and connected. The basepoint excludes the empty set.",
+      "nonvacuity": "The exterior of the genus eighteen surface has compact connected complement outside an open tubular neighborhood.",
+      "quantifiers": "A single regular domain, basepoint and generating tuple witness the existence claim.",
+      "scope_and_credit": "Gordon Theorem 1.3 gives the needed group in a later construction. The polyhedral realization cited by the Garden is distinct from the explicit smooth exterior.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A nonempty compact sublevel cannot be all of Euclidean four space. A regular boundary therefore occurs.",
+      "clause": "regular",
+      "conclusion": "The nonzero derivative at zero gives a smooth boundary by the regular value theorem. A single regular domain, basepoint and generating tuple witness the existence claim.",
+      "definitions": "The nonzero derivative at zero gives a smooth boundary by the regular value theorem.",
+      "dependencies": "Choose the chart pole inside the removed tube. A signed collar coordinate can be extended by constants on either side to give a global regular defining function. Radial retraction preserves the complement group.",
+      "hypotheses": "The zero level must be regular and the closed sublevel compact and connected. The basepoint excludes the empty set.",
+      "nonvacuity": "The exterior of the genus eighteen surface has compact connected complement outside an open tubular neighborhood.",
+      "quantifiers": "A single regular domain, basepoint and generating tuple witness the existence claim.",
+      "scope_and_credit": "Gordon Theorem 1.3 gives the needed group in a later construction. The polyhedral realization cited by the Garden is distinct from the explicit smooth exterior.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A nonempty compact sublevel cannot be all of Euclidean four space. A regular boundary therefore occurs.",
+      "clause": "group",
+      "conclusion": "The fundamental group uses the whole closed sublevel and a point in that set. A single regular domain, basepoint and generating tuple witness the existence claim.",
+      "definitions": "The fundamental group uses the whole closed sublevel and a point in that set.",
+      "dependencies": "Choose the chart pole inside the removed tube. A signed collar coordinate can be extended by constants on either side to give a global regular defining function. Radial retraction preserves the complement group.",
+      "hypotheses": "The zero level must be regular and the closed sublevel compact and connected. The basepoint excludes the empty set.",
+      "nonvacuity": "The exterior of the genus eighteen surface has compact connected complement outside an open tubular neighborhood.",
+      "quantifiers": "A single regular domain, basepoint and generating tuple witness the existence claim.",
+      "scope_and_credit": "Gordon Theorem 1.3 gives the needed group in a later construction. The polyhedral realization cited by the Garden is distinct from the explicit smooth exterior.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A nonempty compact sublevel cannot be all of Euclidean four space. A regular boundary therefore occurs.",
+      "clause": "word",
+      "conclusion": "Generation requires a signed word for every group element before undecidability is tested. A single regular domain, basepoint and generating tuple witness the existence claim.",
+      "definitions": "Generation requires a signed word for every group element before undecidability is tested.",
+      "dependencies": "Choose the chart pole inside the removed tube. A signed collar coordinate can be extended by constants on either side to give a global regular defining function. Radial retraction preserves the complement group.",
+      "hypotheses": "The zero level must be regular and the closed sublevel compact and connected. The basepoint excludes the empty set.",
+      "nonvacuity": "The exterior of the genus eighteen surface has compact connected complement outside an open tubular neighborhood.",
+      "quantifiers": "A single regular domain, basepoint and generating tuple witness the existence claim.",
+      "scope_and_credit": "Gordon Theorem 1.3 gives the needed group in a later construction. The polyhedral realization cited by the Garden is distinct from the explicit smooth exterior.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c5e83dbdefdb9a0c77cb82e7b228a8738a58673556f7eff2bf694cedf537376c",
+  "repository": "lean4human/L4H-20261216-111524-3357-SmoothFourDimensionalDomainWithUnsolvableWordProblem",
+  "reviewer_operation": "site-review-IvKzfTaJyxHqJQrVWxXCJcNxpcJtj1LEWgufmENz-4k",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "A single regular domain, basepoint and generating tuple witness the existence claim. The zero level must be regular and the closed sublevel compact and connected. The basepoint excludes the empty set. Choose the chart pole inside the removed tube. A signed collar coordinate can be extended by constants on either side to give a global regular defining function. Radial retraction preserves the complement group. Gordon Theorem 1.3 gives the needed group in a later construction. The polyhedral realization cited by the Garden is distinct from the explicit smooth exterior.",
+  "source_digest": "dcc83f1de4152ad0c66e5e20c12704e262424e1a9a7822f49a9e7129d2178ced",
+  "target_id": "proposition"
+}
