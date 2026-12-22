@@ -1,0 +1,81 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\title{A regular smooth thickening of a finite union of polytopes}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{theorem}
+Let $P=\bigcup_{i=1}^n P_i$ be a nonempty connected union of finitely
+many compact convex polytopes in $\mathbb R^d$. There exists a smooth
+function $F$ on $\mathbb R^d$ with $0$ a regular value such that
+$Q=\{F\le 0\}$ is compact, $P\subset\operatorname{int}Q$, and
+the inclusion $P\to Q$ is a homotopy equivalence.
+\end{theorem}
+\begin{proof}
+Use affine inequalities $\ell_{ij}\le0$ for the polytopes.
+Equalities can be imposed by including both signs. Include redundant
+bounds $-R\le x_k\le R$ for a box containing the union. Put
+\[
+ g(t)=\begin{cases}t\exp(-1/t)&t>0,\\0&t\le0,\end{cases}
+ \qquad f_i(x)=\sum_j g(\ell_{ij}(x)).
+\]
+The function $g$ is smooth with $g'(t)>0$ on the positive half-line.
+Each $f_i$ is nonnegative with zero set $P_i$, and
+$\{f_i\le g(1)\}$ is compact by the box inequalities. When $y\in P_i$
+the function $f_i$ is nonincreasing along the segment from $x$ to $y$.
+Indeed positive affine violations decrease and nonpositive ones
+stay nonpositive. In particular $Df_i(x)(y-x)<0$ if $x\notin P_i$,
+since at least one violation then strictly decreases to first order.
+
+Choose $0<\varepsilon\le g(1)$ so that for each $x$ the set
+$J(x)=\{i:f_i(x)\le\varepsilon\}$ has
+$\bigcap_{i\in J(x)} P_i\ne\varnothing$, taking the empty intersection
+to be all of space. For each nonempty subfamily with empty common
+intersection, the corresponding simultaneous closed sublevels have
+empty intersection for a sufficiently small positive threshold by
+nested compactness. There are only finitely many subfamilies.
+There is a continuous $r:\mathbb R^d\to\mathbb R^d$ with
+$r(x)\in\bigcap_{i\in J(x)}P_i$. Indeed, $J(z)\subset J(x)$ near $x$,
+so a single constant choice works on that neighborhood. Use a
+subordinate partition of unity and convexity to average these choices.
+
+Write
+\[
+ S(x)=\sum_i g(\varepsilon-f_i(x)),\qquad F(x)=g(\varepsilon)/2-S(x).
+\]
+On $P$, $S\ge g(\varepsilon)$, and on $Q$ some $f_i<\varepsilon$.
+Thus $Q$ is a closed subset of a finite union of compact sets and
+$r(Q)\subset P$. On $F=0$ each positive summand of $S$ has
+$0<f_i(x)<\varepsilon$. Its directional derivative towards $r(x)$
+is strictly positive, and zero summands have zero derivative. Hence
+$DF(x)\ne0$ on $F=0$. Along the straight segment to $r(x)$,
+each initially positive summand is nondecreasing and the others
+remain nonnegative. The segment therefore stays in $Q$ if $x\in Q$.
+If $x\in P_i$, both endpoints lie in $P_i$. These straight homotopies
+exhibit the two inverse laws up to homotopy and imply connectedness.
+\end{proof}
+
+\paragraph{Application to the four-dimensional domain question.}
+Start with a finitely presented group with unsolvable word problem
+by the Novikov--Boone theorem. The corollary on page 147 of
+\href{https://doi.org/10.1017/S0004972700012338}{Drani\v{s}nikov and
+Repov\v{s}, Bull.\ Austral.\ Math.\ Soc.\ 47 (1993), 145--148}
+realizes the group by a two-dimensional polyhedron in $\mathbb R^4$.
+For the precise form of the embedding take
+\href{https://arxiv.org/pdf/1512.05152v2#page=3}{S. Parsa,
+\emph{Small Model 2-Complexes in 4-Space and Applications},
+arXiv:1512.05152v2, pp.\ 3--4, Theorem 1}.
+The definition of realization there requires a simplex-wise linear
+embedding. Redundant relators can be added if needed to meet the
+convention on the number of relations. Use the closed simplices
+of this finite connected model as the polytopes. The inclusion
+induces a based isomorphism of fundamental groups. Transport a finite
+generating tuple along it. Every signed word evaluates to the identity
+for the new tuple exactly when it did for the old one. The resulting
+$Q$ has the required fundamental group and is a compact connected
+smooth domain by the regular value theorem. This argument uses
+the cited existence and realization theorems as external inputs.
+\end{document}
